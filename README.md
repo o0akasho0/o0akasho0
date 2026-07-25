@@ -45,6 +45,17 @@ I'm a final-year B.Tech Computer Science student passionate about turning raw da
 
 **Development/Tools:** Node.js • PHP • Git • GitHub • VS Code
 
+---
+
+## 🔥 Featured Projects
+
+### 📊 Retail Sales Dashboard
+
+An interactive Power BI dashboard for retail sales analysis using KPIs, DAX measures and data visualization.
+
+🔗 **Repository:** https://github.com/o0akasho0/Retail-Dashboard
+
+
 ## 📊 GitHub Stats
 
 <div align="center">
