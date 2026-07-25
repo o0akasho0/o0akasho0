@@ -45,25 +45,6 @@ I'm a final-year B.Tech Computer Science student passionate about turning raw da
 
 **Development/Tools:** Node.js • PHP • Git • GitHub • VS Code
 
----
-
-## 🔥 Featured Projects
-
-### 💰 Donation & Fundraising Platform
-A platform that connects people who need financial support with people willing to donate, making the fundraising process simple and transparent. Built using **HTML**, **CSS**, **JavaScript** on the front end, with a **PHP** and **Node.js** backend.
-
-[🔗 View Repository](#)
-
----
-
-### 📌 [Project Name]
-[1–2 line description of what it does.]
-Built using **[Tech 1]**, **[Tech 2]**, **[Tech 3]**.
-
-[🔗 View Repository](#)
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
