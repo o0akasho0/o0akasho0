@@ -49,6 +49,27 @@ I'm a final-year B.Tech Computer Science student passionate about turning raw da
 
 ## 🔥 Featured Projects
 
+### ❤️ Heart Disease Prediction
+Machine Learning project for predicting heart disease using Logistic Regression, Decision Tree, and Random Forest, with EDA and feature importance analysis.
+
+🔗 [GitHub Repository](https://github.com/o0akasho0/Heart-Disease-Prediction)
+
+### 🚀 Anti-Gravity Lab
+Interactive physics simulator built using HTML, CSS, JavaScript, and Bootstrap, featuring real-time gravity and motion visualization.
+
+🔗 [GitHub Repository](https://github.com/o0akasho0/anti-gravity-lab)
+
+### 💰 Data Professional Salary Prediction
+Machine Learning project focused on predicting professional salaries using data analysis and predictive modeling techniques.
+
+🔗 [GitHub Repository](https://github.com/o0akasho0/Data_Professional_Salary_Prediction)
+
+### 🎬 Movie Recommendation System
+A recommendation system that suggests movies based on user preferences and available movie data.
+
+🔗 [GitHub Repository](https://github.com/o0akasho0/Movie-Recommendation)
+
+
 ### 📊 Retail Sales Dashboard
 
 An interactive Power BI dashboard for retail sales analysis using KPIs, DAX measures and data visualization.
